@@ -1,0 +1,6 @@
+@import "tailwindcss";
+@layer components{ 
+  .topHeader{ 
+    @apply flex items-center gap-1 border-r-1 border-r-gray-300 px-4;
+  }
+}
